@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T08:28:40.347Z",
+  "generated_at": "2026-12-01T02:13:03.301Z",
   "total_resorts": 103,
   "data_source": "Open-Meteo",
   "units": "in",
   "coverage": {
-    "fresh": 103,
-    "stale": 0,
+    "fresh": 101,
+    "stale": 2,
     "unavailable": 0
   },
   "resorts": [
@@ -15,7 +15,7 @@
       "name": "Whistler Blackcomb",
       "lat": 50.080743,
       "lng": -122.931545,
-      "status": "fresh",
+      "status": "stale",
       "units": "in",
       "data_source": "Open-Meteo",
       "window_start": "2026-11-30T08:00:00.000Z",
@@ -32,14 +32,16 @@
         "lat": 50.07432,
         "lng": -122.91853,
         "elevation_m": 1376
-      }
+      },
+      "last_attempted_at": "2026-12-01T02:13:03.301Z",
+      "error": "Refresh failed; retained previous forecast with its original time windows"
     },
     {
       "resort_id": "vail",
       "name": "Vail",
       "lat": 39.602952,
       "lng": -106.350729,
-      "status": "fresh",
+      "status": "stale",
       "units": "in",
       "data_source": "Open-Meteo",
       "window_start": "2026-11-30T08:00:00.000Z",
@@ -56,7 +58,9 @@
         "lat": 39.599964,
         "lng": -106.3422,
         "elevation_m": 3324
-      }
+      },
+      "last_attempted_at": "2026-12-01T02:13:03.301Z",
+      "error": "Refresh failed; retained previous forecast with its original time windows"
     },
     {
       "resort_id": "park-city",
@@ -66,16 +70,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.2,
-      "snowfall_48hr": 6.1,
-      "snowfall_7day": 6.3,
-      "last_updated": "2026-11-30T08:28:40.914Z",
+      "snowfall_24hr": 0.3,
+      "snowfall_48hr": 2.1,
+      "snowfall_7day": 11.1,
+      "last_updated": "2026-12-01T02:14:20.608Z",
       "model_location": {
         "lat": 40.650406,
         "lng": -111.56181,
@@ -90,16 +94,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.1,
-      "snowfall_7day": 0.4,
-      "last_updated": "2026-11-30T08:28:41.040Z",
+      "snowfall_48hr": 0,
+      "snowfall_7day": 1.5,
+      "last_updated": "2026-12-01T02:14:20.722Z",
       "model_location": {
         "lat": 39.483547,
         "lng": -106.08192,
@@ -114,16 +118,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.4,
-      "snowfall_48hr": 3.2,
-      "snowfall_7day": 4.8,
-      "last_updated": "2026-11-30T08:28:41.163Z",
+      "snowfall_24hr": 2,
+      "snowfall_48hr": 3.3,
+      "snowfall_7day": 4.2,
+      "last_updated": "2026-12-01T02:14:20.834Z",
       "model_location": {
         "lat": 38.919212,
         "lng": -119.919426,
@@ -138,16 +142,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0,
-      "snowfall_7day": 0.6,
-      "last_updated": "2026-11-30T08:28:41.285Z",
+      "snowfall_48hr": 0.4,
+      "snowfall_7day": 5.4,
+      "last_updated": "2026-12-01T02:14:20.946Z",
       "model_location": {
         "lat": 39.13062,
         "lng": -106.808075,
@@ -162,16 +166,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 2,
-      "snowfall_48hr": 3.7,
-      "snowfall_7day": 6.3,
-      "last_updated": "2026-11-30T08:28:41.409Z",
+      "snowfall_24hr": 0.2,
+      "snowfall_48hr": 1.5,
+      "snowfall_7day": 4.7,
+      "last_updated": "2026-12-01T02:14:21.057Z",
       "model_location": {
         "lat": 43.616154,
         "lng": -110.84001,
@@ -186,16 +190,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 3,
-      "snowfall_48hr": 3.5,
-      "snowfall_7day": 3.5,
-      "last_updated": "2026-11-30T08:28:41.530Z",
+      "snowfall_24hr": 2.1,
+      "snowfall_48hr": 2.3,
+      "snowfall_7day": 2.3,
+      "last_updated": "2026-12-01T02:14:21.168Z",
       "model_location": {
         "lat": 51.119774,
         "lng": -115.758026,
@@ -210,16 +214,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.1,
-      "snowfall_7day": 0.6,
-      "last_updated": "2026-11-30T08:28:41.654Z",
+      "snowfall_48hr": 0,
+      "snowfall_7day": 0,
+      "last_updated": "2026-12-01T02:14:21.280Z",
       "model_location": {
         "lat": 51.448742,
         "lng": -116.12193,
@@ -234,16 +238,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 2.2,
-      "snowfall_48hr": 2.2,
-      "snowfall_7day": 5,
-      "last_updated": "2026-11-30T08:28:41.776Z",
+      "snowfall_24hr": 0.3,
+      "snowfall_48hr": 1.5,
+      "snowfall_7day": 3.5,
+      "last_updated": "2026-12-01T02:14:21.390Z",
       "model_location": {
         "lat": 45.290604,
         "lng": -111.417946,
@@ -258,16 +262,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.9,
-      "snowfall_7day": 1.2,
-      "last_updated": "2026-11-30T08:28:41.898Z",
+      "snowfall_48hr": 0.1,
+      "snowfall_7day": 1.1,
+      "last_updated": "2026-12-01T02:14:21.503Z",
       "model_location": {
         "lat": 40.461796,
         "lng": -106.77184,
@@ -282,16 +286,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 5.5,
-      "snowfall_48hr": 8.8,
-      "snowfall_7day": 10.7,
-      "last_updated": "2026-11-30T08:28:42.019Z",
+      "snowfall_24hr": 9,
+      "snowfall_48hr": 10.2,
+      "snowfall_7day": 14.2,
+      "last_updated": "2026-12-01T02:14:21.614Z",
       "model_location": {
         "lat": 37.645466,
         "lng": -119.02926,
@@ -306,16 +310,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.4,
-      "snowfall_48hr": 3.6,
-      "snowfall_7day": 9.3,
-      "last_updated": "2026-11-30T08:28:42.141Z",
+      "snowfall_24hr": 2.7,
+      "snowfall_48hr": 2.7,
+      "snowfall_7day": 8.9,
+      "last_updated": "2026-12-01T02:14:21.725Z",
       "model_location": {
         "lat": 39.18738,
         "lng": -120.2566,
@@ -330,16 +334,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.2,
-      "snowfall_7day": 6,
-      "last_updated": "2026-11-30T08:28:42.263Z",
+      "snowfall_48hr": 1.7,
+      "snowfall_7day": 8.4,
+      "last_updated": "2026-12-01T02:14:21.837Z",
       "model_location": {
         "lat": 37.93012,
         "lng": -107.85748,
@@ -354,16 +358,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 4,
-      "snowfall_48hr": 4,
-      "snowfall_7day": 5.3,
-      "last_updated": "2026-11-30T08:28:42.384Z",
+      "snowfall_24hr": 1.7,
+      "snowfall_48hr": 2.5,
+      "snowfall_7day": 5.4,
+      "last_updated": "2026-12-01T02:14:22.166Z",
       "model_location": {
         "lat": 43.64902,
         "lng": -114.4225,
@@ -378,16 +382,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.4,
-      "snowfall_48hr": 11.7,
-      "snowfall_7day": 13.2,
-      "last_updated": "2026-11-30T08:28:42.506Z",
+      "snowfall_24hr": 0.5,
+      "snowfall_48hr": 3,
+      "snowfall_7day": 14.8,
+      "last_updated": "2026-12-01T02:14:22.277Z",
       "model_location": {
         "lat": 40.605297,
         "lng": -111.480804,
@@ -402,16 +406,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 0.7,
-      "last_updated": "2026-11-30T08:28:42.627Z",
+      "snowfall_7day": 2.2,
+      "last_updated": "2026-12-01T02:14:22.389Z",
       "model_location": {
         "lat": 43.59475,
         "lng": -72.79971,
@@ -426,16 +430,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.1,
-      "snowfall_48hr": 0.1,
-      "snowfall_7day": 4.8,
-      "last_updated": "2026-11-30T08:28:42.747Z",
+      "snowfall_24hr": 0,
+      "snowfall_48hr": 0,
+      "snowfall_7day": 1,
+      "last_updated": "2026-12-01T02:14:22.500Z",
       "model_location": {
         "lat": 44.513096,
         "lng": -72.79699,
@@ -450,16 +454,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.9,
-      "snowfall_48hr": 11.2,
-      "snowfall_7day": 13.5,
-      "last_updated": "2026-11-30T08:28:42.869Z",
+      "snowfall_24hr": 0.6,
+      "snowfall_48hr": 3.8,
+      "snowfall_7day": 15.8,
+      "last_updated": "2026-12-01T02:14:22.612Z",
       "model_location": {
         "lat": 40.588894,
         "lng": -111.621185,
@@ -474,16 +478,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.9,
-      "snowfall_48hr": 13.7,
-      "snowfall_7day": 16,
-      "last_updated": "2026-11-30T08:28:42.990Z",
+      "snowfall_24hr": 0.7,
+      "snowfall_48hr": 4.7,
+      "snowfall_7day": 16.7,
+      "last_updated": "2026-12-01T02:14:22.723Z",
       "model_location": {
         "lat": 40.55813,
         "lng": -111.65083,
@@ -498,16 +502,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0,
-      "snowfall_7day": 6.1,
-      "last_updated": "2026-11-30T08:28:43.111Z",
+      "snowfall_48hr": 2.2,
+      "snowfall_7day": 13,
+      "last_updated": "2026-12-01T02:14:22.835Z",
       "model_location": {
         "lat": 36.576855,
         "lng": -105.440285,
@@ -522,16 +526,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.1,
-      "snowfall_7day": 0.4,
-      "last_updated": "2026-11-30T08:28:43.233Z",
+      "snowfall_48hr": 0.3,
+      "snowfall_7day": 1.5,
+      "last_updated": "2026-12-01T02:14:22.946Z",
       "model_location": {
         "lat": 39.478497,
         "lng": -106.151505,
@@ -546,16 +550,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.1,
-      "snowfall_7day": 0.1,
-      "last_updated": "2026-11-30T08:28:43.353Z",
+      "snowfall_48hr": 0.2,
+      "snowfall_7day": 0.5,
+      "last_updated": "2026-12-01T02:14:23.057Z",
       "model_location": {
         "lat": 39.857395,
         "lng": -105.77462,
@@ -570,16 +574,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.1,
-      "snowfall_7day": 0.4,
-      "last_updated": "2026-11-30T08:28:43.474Z",
+      "snowfall_48hr": 0,
+      "snowfall_7day": 0.5,
+      "last_updated": "2026-12-01T02:14:23.169Z",
       "model_location": {
         "lat": 39.576565,
         "lng": -105.91747,
@@ -594,16 +598,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.1,
+      "snowfall_48hr": 0,
       "snowfall_7day": 0.7,
-      "last_updated": "2026-11-30T08:28:43.809Z",
+      "last_updated": "2026-12-01T02:14:23.283Z",
       "model_location": {
         "lat": 39.635193,
         "lng": -105.85411,
@@ -618,16 +622,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.4,
-      "snowfall_7day": 1.6,
-      "last_updated": "2026-11-30T08:28:43.932Z",
+      "snowfall_48hr": 0.7,
+      "snowfall_7day": 2.9,
+      "last_updated": "2026-12-01T02:14:23.394Z",
       "model_location": {
         "lat": 38.902206,
         "lng": -106.95252,
@@ -642,16 +646,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.1,
-      "snowfall_7day": 0.2,
-      "last_updated": "2026-11-30T08:28:44.053Z",
+      "snowfall_48hr": 0,
+      "snowfall_7day": 1.2,
+      "last_updated": "2026-12-01T02:14:23.505Z",
       "model_location": {
         "lat": 39.686462,
         "lng": -105.89536,
@@ -666,16 +670,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 3.4,
-      "snowfall_48hr": 5,
-      "snowfall_7day": 5.9,
-      "last_updated": "2026-11-30T08:28:44.175Z",
+      "snowfall_24hr": 0.7,
+      "snowfall_48hr": 0.7,
+      "snowfall_7day": 3.9,
+      "last_updated": "2026-12-01T02:14:23.616Z",
       "model_location": {
         "lat": 43.971092,
         "lng": -121.701515,
@@ -690,16 +694,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 10.1,
-      "snowfall_48hr": 10.6,
-      "snowfall_7day": 14.2,
-      "last_updated": "2026-11-30T08:28:44.296Z",
+      "snowfall_24hr": 0.7,
+      "snowfall_48hr": 0.7,
+      "snowfall_7day": 1.9,
+      "last_updated": "2026-12-01T02:14:23.727Z",
       "model_location": {
         "lat": 46.921776,
         "lng": -121.4852,
@@ -714,16 +718,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.7,
-      "snowfall_48hr": 8.6,
-      "snowfall_7day": 10.7,
-      "last_updated": "2026-11-30T08:28:44.416Z",
+      "snowfall_24hr": 3.1,
+      "snowfall_48hr": 3.1,
+      "snowfall_7day": 4,
+      "last_updated": "2026-12-01T02:14:23.837Z",
       "model_location": {
         "lat": 47.739815,
         "lng": -121.07224,
@@ -738,16 +742,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0,
-      "snowfall_48hr": 1.1,
-      "snowfall_7day": 4.2,
-      "last_updated": "2026-11-30T08:28:44.538Z",
+      "snowfall_24hr": 1.9,
+      "snowfall_48hr": 1.9,
+      "snowfall_7day": 3.2,
+      "last_updated": "2026-12-01T02:14:23.948Z",
       "model_location": {
         "lat": 48.842342,
         "lng": -121.67723,
@@ -762,16 +766,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 5.1,
-      "snowfall_48hr": 12.2,
-      "snowfall_7day": 14.2,
-      "last_updated": "2026-11-30T08:28:44.664Z",
+      "snowfall_24hr": 2.9,
+      "snowfall_48hr": 3.2,
+      "snowfall_7day": 3.3,
+      "last_updated": "2026-12-01T02:14:24.059Z",
       "model_location": {
         "lat": 48.359203,
         "lng": -116.63195,
@@ -786,16 +790,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1.2,
-      "snowfall_48hr": 1.9,
-      "snowfall_7day": 2.1,
-      "last_updated": "2026-11-30T08:28:44.785Z",
+      "snowfall_24hr": 1.3,
+      "snowfall_48hr": 1.3,
+      "snowfall_7day": 1.4,
+      "last_updated": "2026-12-01T02:14:24.171Z",
       "model_location": {
         "lat": 50.88907,
         "lng": -119.8732,
@@ -810,16 +814,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1.2,
+      "snowfall_24hr": 3.4,
       "snowfall_48hr": 3.4,
-      "snowfall_7day": 5.1,
-      "last_updated": "2026-11-30T08:28:44.906Z",
+      "snowfall_7day": 3.6,
+      "last_updated": "2026-12-01T02:14:24.283Z",
       "model_location": {
         "lat": 50.991146,
         "lng": -118.10964,
@@ -834,16 +838,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 3.8,
-      "snowfall_48hr": 5,
-      "snowfall_7day": 7,
-      "last_updated": "2026-11-30T08:28:45.027Z",
+      "snowfall_24hr": 0.7,
+      "snowfall_48hr": 0.8,
+      "snowfall_7day": 0.9,
+      "last_updated": "2026-12-01T02:14:24.393Z",
       "model_location": {
         "lat": 49.453293,
         "lng": -115.11693,
@@ -858,16 +862,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 7.2,
-      "snowfall_48hr": 11.4,
-      "snowfall_7day": 11.4,
-      "last_updated": "2026-11-30T08:28:45.150Z",
+      "snowfall_24hr": 3.7,
+      "snowfall_48hr": 3.7,
+      "snowfall_7day": 3.7,
+      "last_updated": "2026-12-01T02:14:24.718Z",
       "model_location": {
         "lat": 49.733494,
         "lng": -118.924446,
@@ -882,16 +886,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 2,
-      "snowfall_48hr": 2.3,
-      "snowfall_7day": 2.3,
-      "last_updated": "2026-11-30T08:28:45.271Z",
+      "snowfall_24hr": 0.7,
+      "snowfall_48hr": 0.7,
+      "snowfall_7day": 0.8,
+      "last_updated": "2026-12-01T02:14:24.830Z",
       "model_location": {
         "lat": 51.298714,
         "lng": -117.059845,
@@ -906,16 +910,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.2,
-      "snowfall_48hr": 0.2,
-      "snowfall_7day": 3.4,
-      "last_updated": "2026-11-30T08:28:45.394Z",
+      "snowfall_24hr": 0,
+      "snowfall_48hr": 0,
+      "snowfall_7day": 2.1,
+      "last_updated": "2026-12-01T02:14:24.941Z",
       "model_location": {
         "lat": 46.22551,
         "lng": -74.55689,
@@ -930,16 +934,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0.1,
       "snowfall_48hr": 0.1,
-      "snowfall_7day": 0.2,
-      "last_updated": "2026-11-30T08:28:45.516Z",
+      "snowfall_7day": 0.9,
+      "last_updated": "2026-12-01T02:14:25.052Z",
       "model_location": {
         "lat": 44.490417,
         "lng": -80.334785,
@@ -954,16 +958,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.1,
-      "snowfall_48hr": 0.1,
-      "snowfall_7day": 4,
-      "last_updated": "2026-11-30T08:28:45.637Z",
+      "snowfall_24hr": 0,
+      "snowfall_48hr": 0,
+      "snowfall_7day": 4.3,
+      "last_updated": "2026-12-01T02:14:25.164Z",
       "model_location": {
         "lat": 45.007713,
         "lng": -70.315056,
@@ -978,16 +982,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 2.2,
-      "last_updated": "2026-11-30T08:28:45.758Z",
+      "snowfall_7day": 3,
+      "last_updated": "2026-12-01T02:14:25.275Z",
       "model_location": {
         "lat": 44.48668,
         "lng": -70.890594,
@@ -1002,16 +1006,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 3,
-      "last_updated": "2026-11-30T08:28:45.880Z",
+      "snowfall_7day": 2.1,
+      "last_updated": "2026-12-01T02:14:25.387Z",
       "model_location": {
         "lat": 44.150784,
         "lng": -72.93589,
@@ -1026,16 +1030,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 0.5,
-      "last_updated": "2026-11-30T08:28:46.001Z",
+      "snowfall_7day": 2.8,
+      "last_updated": "2026-12-01T02:14:25.498Z",
       "model_location": {
         "lat": 43.087994,
         "lng": -72.914215,
@@ -1050,16 +1054,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 1,
-      "last_updated": "2026-11-30T08:28:46.123Z",
+      "snowfall_7day": 2.2,
+      "last_updated": "2026-12-01T02:14:25.610Z",
       "model_location": {
         "lat": 43.391975,
         "lng": -72.76137,
@@ -1074,16 +1078,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 4,
-      "last_updated": "2026-11-30T08:28:46.244Z",
+      "snowfall_7day": 0.9,
+      "last_updated": "2026-12-01T02:14:25.722Z",
       "model_location": {
         "lat": 44.93098,
         "lng": -72.51679,
@@ -1098,16 +1102,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 4.7,
-      "last_updated": "2026-11-30T08:28:46.366Z",
+      "snowfall_7day": 1,
+      "last_updated": "2026-12-01T02:14:25.833Z",
       "model_location": {
         "lat": 44.57193,
         "lng": -72.81333,
@@ -1122,16 +1126,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 3.3,
-      "last_updated": "2026-11-30T08:28:46.487Z",
+      "snowfall_7day": 4.9,
+      "last_updated": "2026-12-01T02:14:25.946Z",
       "model_location": {
         "lat": 44.058983,
         "lng": -71.65145,
@@ -1146,16 +1150,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.1,
-      "snowfall_48hr": 0.1,
-      "snowfall_7day": 1.5,
-      "last_updated": "2026-11-30T08:28:46.609Z",
+      "snowfall_24hr": 0,
+      "snowfall_48hr": 0,
+      "snowfall_7day": 2.3,
+      "last_updated": "2026-12-01T02:14:26.269Z",
       "model_location": {
         "lat": 44.17704,
         "lng": -71.68187,
@@ -1170,16 +1174,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.7,
-      "snowfall_48hr": 0.7,
-      "snowfall_7day": 5.5,
-      "last_updated": "2026-11-30T08:28:46.733Z",
+      "snowfall_24hr": 0,
+      "snowfall_48hr": 0,
+      "snowfall_7day": 6.1,
+      "last_updated": "2026-12-01T02:14:26.381Z",
       "model_location": {
         "lat": 44.256786,
         "lng": -71.259544,
@@ -1194,16 +1198,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 5.3,
-      "last_updated": "2026-11-30T08:28:46.854Z",
+      "snowfall_7day": 4.9,
+      "last_updated": "2026-12-01T02:14:26.493Z",
       "model_location": {
         "lat": 44.242867,
         "lng": -71.46037,
@@ -1218,16 +1222,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.6,
-      "snowfall_48hr": 4.1,
-      "snowfall_7day": 4.1,
-      "last_updated": "2026-11-30T08:28:46.976Z",
+      "snowfall_24hr": 0,
+      "snowfall_48hr": 0.8,
+      "snowfall_7day": 2.3,
+      "last_updated": "2026-12-01T02:14:26.604Z",
       "model_location": {
         "lat": 41.18899,
         "lng": -111.853226,
@@ -1242,16 +1246,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 2.9,
-      "snowfall_48hr": 6.5,
-      "snowfall_7day": 6.5,
-      "last_updated": "2026-11-30T08:28:47.097Z",
+      "snowfall_24hr": 0.3,
+      "snowfall_48hr": 1.9,
+      "snowfall_7day": 9.8,
+      "last_updated": "2026-12-01T02:14:26.716Z",
       "model_location": {
         "lat": 41.392025,
         "lng": -111.75035,
@@ -1266,16 +1270,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.6,
-      "snowfall_48hr": 8.6,
-      "snowfall_7day": 10.2,
-      "last_updated": "2026-11-30T08:28:47.218Z",
+      "snowfall_24hr": 0.4,
+      "snowfall_48hr": 3,
+      "snowfall_7day": 14.7,
+      "last_updated": "2026-12-01T02:14:26.828Z",
       "model_location": {
         "lat": 40.619656,
         "lng": -111.59151,
@@ -1290,16 +1294,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.6,
-      "snowfall_48hr": 8.6,
-      "snowfall_7day": 10.2,
-      "last_updated": "2026-11-30T08:28:47.339Z",
+      "snowfall_24hr": 0.4,
+      "snowfall_48hr": 3,
+      "snowfall_7day": 14.7,
+      "last_updated": "2026-12-01T02:14:26.939Z",
       "model_location": {
         "lat": 40.619656,
         "lng": -111.59151,
@@ -1314,16 +1318,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.1,
-      "snowfall_7day": 0.9,
-      "last_updated": "2026-11-30T08:28:47.460Z",
+      "snowfall_48hr": 0.2,
+      "snowfall_7day": 5.2,
+      "last_updated": "2026-12-01T02:14:27.051Z",
       "model_location": {
         "lat": 39.176083,
         "lng": -106.91896,
@@ -1338,16 +1342,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0.1,
-      "snowfall_7day": 0.7,
-      "last_updated": "2026-11-30T08:28:47.581Z",
+      "snowfall_7day": 5.3,
+      "last_updated": "2026-12-01T02:14:27.163Z",
       "model_location": {
         "lat": 39.152,
         "lng": -106.880806,
@@ -1362,16 +1366,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 0.3,
-      "last_updated": "2026-11-30T08:28:47.702Z",
+      "snowfall_7day": 4,
+      "last_updated": "2026-12-01T02:14:27.275Z",
       "model_location": {
         "lat": 39.178825,
         "lng": -106.88435,
@@ -1386,16 +1390,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.1,
-      "snowfall_7day": 0.1,
-      "last_updated": "2026-11-30T08:28:47.823Z",
+      "snowfall_48hr": 0,
+      "snowfall_7day": 4.1,
+      "last_updated": "2026-12-01T02:14:27.387Z",
       "model_location": {
         "lat": 39.611095,
         "lng": -106.554665,
@@ -1410,16 +1414,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.3,
-      "snowfall_7day": 7.1,
-      "last_updated": "2026-11-30T08:28:47.944Z",
+      "snowfall_48hr": 5.8,
+      "snowfall_7day": 15.4,
+      "last_updated": "2026-12-01T02:14:27.499Z",
       "model_location": {
         "lat": 37.632225,
         "lng": -107.84925,
@@ -1434,16 +1438,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.3,
-      "snowfall_7day": 11.4,
-      "last_updated": "2026-11-30T08:28:48.066Z",
+      "snowfall_48hr": 5.7,
+      "snowfall_7day": 14.8,
+      "last_updated": "2026-12-01T02:14:27.611Z",
       "model_location": {
         "lat": 37.45022,
         "lng": -106.79822,
@@ -1458,16 +1462,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.1,
-      "snowfall_7day": 4.6,
-      "last_updated": "2026-11-30T08:28:48.186Z",
+      "snowfall_48hr": 0.4,
+      "snowfall_7day": 5,
+      "last_updated": "2026-12-01T02:14:27.721Z",
       "model_location": {
         "lat": 38.51552,
         "lng": -106.34718,
@@ -1482,16 +1486,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 0.5,
-      "last_updated": "2026-11-30T08:28:48.307Z",
+      "snowfall_7day": 1.3,
+      "last_updated": "2026-12-01T02:14:27.836Z",
       "model_location": {
         "lat": 39.925476,
         "lng": -105.57077,
@@ -1506,16 +1510,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1.3,
-      "snowfall_48hr": 2.7,
-      "snowfall_7day": 5.1,
-      "last_updated": "2026-11-30T08:28:48.429Z",
+      "snowfall_24hr": 0.6,
+      "snowfall_48hr": 1.8,
+      "snowfall_7day": 3.7,
+      "last_updated": "2026-12-01T02:14:27.947Z",
       "model_location": {
         "lat": 43.794422,
         "lng": -110.95127,
@@ -1530,16 +1534,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1.5,
-      "snowfall_48hr": 2.8,
-      "snowfall_7day": 4.3,
-      "last_updated": "2026-11-30T08:28:48.551Z",
+      "snowfall_24hr": 0.1,
+      "snowfall_48hr": 0.3,
+      "snowfall_7day": 3.1,
+      "last_updated": "2026-12-01T02:14:28.062Z",
       "model_location": {
         "lat": 43.46047,
         "lng": -110.77129,
@@ -1554,16 +1558,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1.6,
-      "snowfall_48hr": 1.6,
-      "snowfall_7day": 1.8,
-      "last_updated": "2026-11-30T08:28:48.672Z",
+      "snowfall_24hr": 0.3,
+      "snowfall_48hr": 0.4,
+      "snowfall_7day": 3.5,
+      "last_updated": "2026-12-01T02:14:28.176Z",
       "model_location": {
         "lat": 45.830463,
         "lng": -110.91481,
@@ -1578,16 +1582,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 2,
-      "snowfall_48hr": 2,
-      "snowfall_7day": 2.9,
-      "last_updated": "2026-11-30T08:28:48.792Z",
+      "snowfall_24hr": 0,
+      "snowfall_48hr": 0,
+      "snowfall_7day": 0.6,
+      "last_updated": "2026-12-01T02:14:28.287Z",
       "model_location": {
         "lat": 48.47078,
         "lng": -114.34042,
@@ -1602,16 +1606,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1.1,
-      "snowfall_48hr": 1.3,
-      "snowfall_7day": 1.5,
-      "last_updated": "2026-11-30T08:28:48.914Z",
+      "snowfall_24hr": 0.5,
+      "snowfall_48hr": 0.5,
+      "snowfall_7day": 2.8,
+      "last_updated": "2026-12-01T02:14:28.399Z",
       "model_location": {
         "lat": 47.026333,
         "lng": -113.98739,
@@ -1626,16 +1630,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 0.1,
-      "last_updated": "2026-11-30T08:28:49.035Z",
+      "snowfall_7day": 0.4,
+      "last_updated": "2026-12-01T02:14:28.513Z",
       "model_location": {
         "lat": 42.55,
         "lng": 1.6599998,
@@ -1650,16 +1654,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 4.7,
-      "snowfall_48hr": 5.9,
-      "snowfall_7day": 6.2,
-      "last_updated": "2026-11-30T08:28:49.158Z",
+      "snowfall_24hr": 0.1,
+      "snowfall_48hr": 0.1,
+      "snowfall_7day": 0.1,
+      "last_updated": "2026-12-01T02:14:28.625Z",
       "model_location": {
         "lat": 43.770355,
         "lng": -116.08357,
@@ -1674,16 +1678,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 6.3,
-      "snowfall_48hr": 6.6,
-      "snowfall_7day": 11.9,
-      "last_updated": "2026-11-30T08:28:49.280Z",
+      "snowfall_24hr": 0.7,
+      "snowfall_48hr": 0.7,
+      "snowfall_7day": 3.7,
+      "last_updated": "2026-12-01T02:14:28.736Z",
       "model_location": {
         "lat": 44.691257,
         "lng": -116.15599,
@@ -1698,16 +1702,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0.8,
-      "snowfall_7day": 1.3,
-      "last_updated": "2026-11-30T08:28:49.401Z",
+      "snowfall_48hr": 0,
+      "snowfall_7day": 1,
+      "last_updated": "2026-12-01T02:14:28.848Z",
       "model_location": {
         "lat": 47.506413,
         "lng": -116.123886,
@@ -1722,16 +1726,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 13.4,
-      "snowfall_48hr": 17.3,
-      "snowfall_7day": 19.4,
-      "last_updated": "2026-11-30T08:28:49.522Z",
+      "snowfall_24hr": 2.9,
+      "snowfall_48hr": 2.9,
+      "snowfall_7day": 5.1,
+      "last_updated": "2026-12-01T02:14:28.960Z",
       "model_location": {
         "lat": 45.33758,
         "lng": -121.671715,
@@ -1746,16 +1750,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 10,
-      "snowfall_48hr": 17.1,
-      "snowfall_7day": 19,
-      "last_updated": "2026-11-30T08:28:49.644Z",
+      "snowfall_24hr": 5.2,
+      "snowfall_48hr": 5.2,
+      "snowfall_7day": 8.7,
+      "last_updated": "2026-12-01T02:14:29.071Z",
       "model_location": {
         "lat": 45.33063,
         "lng": -121.7085,
@@ -1770,16 +1774,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 1.2,
-      "snowfall_48hr": 3.1,
-      "snowfall_7day": 3.9,
-      "last_updated": "2026-11-30T08:28:49.766Z",
+      "snowfall_48hr": 1.2,
+      "snowfall_7day": 3.4,
+      "last_updated": "2026-12-01T02:14:29.183Z",
       "model_location": {
         "lat": 43.601593,
         "lng": -122.025375,
@@ -1794,16 +1798,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 3.1,
-      "snowfall_48hr": 3.3,
-      "snowfall_7day": 5.6,
-      "last_updated": "2026-11-30T08:28:49.887Z",
+      "snowfall_24hr": 0.2,
+      "snowfall_48hr": 0.2,
+      "snowfall_7day": 0.6,
+      "last_updated": "2026-12-01T02:14:29.294Z",
       "model_location": {
         "lat": 47.278145,
         "lng": -120.4073,
@@ -1818,16 +1822,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1.4,
-      "snowfall_48hr": 5.1,
-      "snowfall_7day": 7.3,
-      "last_updated": "2026-11-30T08:28:50.007Z",
+      "snowfall_24hr": 1.5,
+      "snowfall_48hr": 1.5,
+      "snowfall_7day": 4.2,
+      "last_updated": "2026-12-01T02:14:29.407Z",
       "model_location": {
         "lat": 47.426582,
         "lng": -121.43954,
@@ -1842,16 +1846,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.6,
-      "snowfall_48hr": 7.7,
-      "snowfall_7day": 8.7,
-      "last_updated": "2026-11-30T08:28:50.129Z",
+      "snowfall_24hr": 1,
+      "snowfall_48hr": 1,
+      "snowfall_7day": 1.4,
+      "last_updated": "2026-12-01T02:14:29.519Z",
       "model_location": {
         "lat": 47.91205,
         "lng": -117.099724,
@@ -1866,16 +1870,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 4.5,
-      "snowfall_48hr": 7.4,
-      "snowfall_7day": 9.9,
-      "last_updated": "2026-11-30T08:28:50.251Z",
+      "snowfall_24hr": 1.8,
+      "snowfall_48hr": 1.8,
+      "snowfall_7day": 3.3,
+      "last_updated": "2026-12-01T02:14:29.630Z",
       "model_location": {
         "lat": 46.605446,
         "lng": -121.40259,
@@ -1890,16 +1894,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1,
-      "snowfall_48hr": 8.3,
-      "snowfall_7day": 9.7,
-      "last_updated": "2026-11-30T08:28:50.429Z",
+      "snowfall_24hr": 0,
+      "snowfall_48hr": 0,
+      "snowfall_7day": 0.3,
+      "last_updated": "2026-12-01T02:14:29.741Z",
       "model_location": {
         "lat": 48.276337,
         "lng": -117.58585,
@@ -1914,16 +1918,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 3.4,
-      "snowfall_48hr": 7.4,
-      "snowfall_7day": 8.6,
-      "last_updated": "2026-11-30T08:28:50.550Z",
+      "snowfall_24hr": 4.1,
+      "snowfall_48hr": 4.1,
+      "snowfall_7day": 4.4,
+      "last_updated": "2026-12-01T02:14:29.853Z",
       "model_location": {
         "lat": 49.07904,
         "lng": -117.85734,
@@ -1938,16 +1942,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 3.6,
-      "snowfall_48hr": 8.5,
-      "snowfall_7day": 9.7,
-      "last_updated": "2026-11-30T08:28:50.670Z",
+      "snowfall_24hr": 6.6,
+      "snowfall_48hr": 6.6,
+      "snowfall_7day": 6.8,
+      "last_updated": "2026-12-01T02:14:29.963Z",
       "model_location": {
         "lat": 49.45178,
         "lng": -117.15243,
@@ -1962,16 +1966,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1.1,
-      "snowfall_48hr": 1.8,
-      "snowfall_7day": 1.8,
-      "last_updated": "2026-11-30T08:28:50.792Z",
+      "snowfall_24hr": 0.8,
+      "snowfall_48hr": 0.8,
+      "snowfall_7day": 0.8,
+      "last_updated": "2026-12-01T02:14:30.075Z",
       "model_location": {
         "lat": 50.442547,
         "lng": -116.21964,
@@ -1986,16 +1990,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.8,
-      "snowfall_48hr": 1.3,
-      "snowfall_7day": 2.6,
-      "last_updated": "2026-11-30T08:28:50.914Z",
+      "snowfall_24hr": 0.5,
+      "snowfall_48hr": 0.7,
+      "snowfall_7day": 1.4,
+      "last_updated": "2026-12-01T02:14:30.185Z",
       "model_location": {
         "lat": 52.759224,
         "lng": -118.14606,
@@ -2010,16 +2014,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1.7,
-      "snowfall_48hr": 2.1,
-      "snowfall_7day": 2.1,
-      "last_updated": "2026-11-30T08:28:51.035Z",
+      "snowfall_24hr": 0.3,
+      "snowfall_48hr": 0.6,
+      "snowfall_7day": 0.6,
+      "last_updated": "2026-12-01T02:14:30.296Z",
       "model_location": {
         "lat": 50.92304,
         "lng": -115.18485,
@@ -2034,16 +2038,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 2.6,
-      "snowfall_48hr": 4.3,
-      "snowfall_7day": 4.4,
-      "last_updated": "2026-11-30T08:28:51.156Z",
+      "snowfall_24hr": 1.8,
+      "snowfall_48hr": 1.8,
+      "snowfall_7day": 2.2,
+      "last_updated": "2026-12-01T02:14:30.408Z",
       "model_location": {
         "lat": 49.319416,
         "lng": -114.45708,
@@ -2058,16 +2062,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 2,
-      "snowfall_48hr": 2.2,
-      "snowfall_7day": 2.2,
-      "last_updated": "2026-11-30T08:28:51.277Z",
+      "snowfall_24hr": 0.9,
+      "snowfall_48hr": 0.9,
+      "snowfall_7day": 0.9,
+      "last_updated": "2026-12-01T02:14:30.519Z",
       "model_location": {
         "lat": 51.191925,
         "lng": -115.61015,
@@ -2082,16 +2086,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 2,
-      "snowfall_48hr": 2,
-      "snowfall_7day": 4.1,
-      "last_updated": "2026-11-30T08:28:51.398Z",
+      "snowfall_24hr": 0,
+      "snowfall_48hr": 0,
+      "snowfall_7day": 5.5,
+      "last_updated": "2026-12-01T02:14:30.631Z",
       "model_location": {
         "lat": 47.276413,
         "lng": -70.614296,
@@ -2106,16 +2110,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 0.9,
-      "last_updated": "2026-11-30T08:28:51.519Z",
+      "snowfall_7day": 0.5,
+      "last_updated": "2026-12-01T02:14:30.742Z",
       "model_location": {
         "lat": 45.252846,
         "lng": -76.78692,
@@ -2130,16 +2134,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1.6,
-      "snowfall_48hr": 4.5,
-      "snowfall_7day": 9.5,
-      "last_updated": "2026-11-30T08:28:51.640Z",
+      "snowfall_24hr": 0.4,
+      "snowfall_48hr": 0.6,
+      "snowfall_7day": 6.7,
+      "last_updated": "2026-12-01T02:14:30.854Z",
       "model_location": {
         "lat": 38.80806,
         "lng": -120.06237,
@@ -2154,16 +2158,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 3.7,
-      "snowfall_48hr": 5.5,
-      "snowfall_7day": 10.4,
-      "last_updated": "2026-11-30T08:28:51.761Z",
+      "snowfall_24hr": 0.9,
+      "snowfall_48hr": 0.9,
+      "snowfall_7day": 8,
+      "last_updated": "2026-12-01T02:14:30.966Z",
       "model_location": {
         "lat": 38.670647,
         "lng": -120.05397,
@@ -2178,16 +2182,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.6,
-      "snowfall_48hr": 3.4,
-      "snowfall_7day": 7.2,
-      "last_updated": "2026-11-30T08:28:51.882Z",
+      "snowfall_24hr": 1.6,
+      "snowfall_48hr": 1.6,
+      "snowfall_7day": 4.2,
+      "last_updated": "2026-12-01T02:14:31.080Z",
       "model_location": {
         "lat": 39.239864,
         "lng": -120.130035,
@@ -2202,16 +2206,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1.6,
-      "snowfall_48hr": 5.9,
-      "snowfall_7day": 9.8,
-      "last_updated": "2026-11-30T08:28:52.004Z",
+      "snowfall_24hr": 1.8,
+      "snowfall_48hr": 1.8,
+      "snowfall_7day": 5.9,
+      "last_updated": "2026-12-01T02:14:31.193Z",
       "model_location": {
         "lat": 39.089325,
         "lng": -120.18887,
@@ -2226,16 +2230,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 2.6,
-      "snowfall_48hr": 8.3,
-      "snowfall_7day": 11,
-      "last_updated": "2026-11-30T08:28:52.125Z",
+      "snowfall_24hr": 6.3,
+      "snowfall_48hr": 8.8,
+      "snowfall_7day": 10.5,
+      "last_updated": "2026-12-01T02:14:31.304Z",
       "model_location": {
         "lat": 39.337955,
         "lng": -119.91022,
@@ -2250,16 +2254,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0.6,
-      "snowfall_48hr": 4.9,
-      "snowfall_7day": 7.3,
-      "last_updated": "2026-11-30T08:28:52.246Z",
+      "snowfall_24hr": 2.3,
+      "snowfall_48hr": 2.5,
+      "snowfall_7day": 4,
+      "last_updated": "2026-12-01T02:14:31.416Z",
       "model_location": {
         "lat": 39.252907,
         "lng": -119.91882,
@@ -2274,16 +2278,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 5.4,
-      "snowfall_48hr": 10.5,
-      "snowfall_7day": 13.5,
-      "last_updated": "2026-11-30T08:28:52.366Z",
+      "snowfall_24hr": 8.8,
+      "snowfall_48hr": 11.1,
+      "snowfall_7day": 12.5,
+      "last_updated": "2026-12-01T02:14:31.528Z",
       "model_location": {
         "lat": 37.75043,
         "lng": -119.06088,
@@ -2298,16 +2302,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0,
-      "snowfall_48hr": 3.1,
-      "snowfall_7day": 10.4,
-      "last_updated": "2026-11-30T08:28:52.488Z",
+      "snowfall_24hr": 1.4,
+      "snowfall_48hr": 5.4,
+      "snowfall_7day": 10.2,
+      "last_updated": "2026-12-01T02:14:31.641Z",
       "model_location": {
         "lat": 34.231365,
         "lng": -116.8485,
@@ -2322,16 +2326,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0,
-      "snowfall_48hr": 8.7,
-      "snowfall_7day": 15.6,
-      "last_updated": "2026-11-30T08:28:52.609Z",
+      "snowfall_24hr": 3.3,
+      "snowfall_48hr": 8.2,
+      "snowfall_7day": 13,
+      "last_updated": "2026-12-01T02:14:31.753Z",
       "model_location": {
         "lat": 34.22574,
         "lng": -116.88033,
@@ -2346,16 +2350,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 0,
-      "snowfall_48hr": 8.2,
-      "snowfall_7day": 10.2,
-      "last_updated": "2026-11-30T08:28:52.730Z",
+      "snowfall_24hr": 11.6,
+      "snowfall_48hr": 15.2,
+      "snowfall_7day": 17.6,
+      "last_updated": "2026-12-01T02:14:31.865Z",
       "model_location": {
         "lat": 34.382915,
         "lng": -117.68872,
@@ -2370,16 +2374,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0,
-      "snowfall_7day": 9.9,
-      "last_updated": "2026-11-30T08:28:52.852Z",
+      "snowfall_48hr": 4.1,
+      "snowfall_7day": 12.6,
+      "last_updated": "2026-12-01T02:14:31.976Z",
       "model_location": {
         "lat": 35.76731,
         "lng": -105.78745,
@@ -2394,16 +2398,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
-      "snowfall_48hr": 0,
-      "snowfall_7day": 2.5,
-      "last_updated": "2026-11-30T08:28:52.972Z",
+      "snowfall_48hr": 1.8,
+      "snowfall_7day": 6.4,
+      "last_updated": "2026-12-01T02:14:32.088Z",
       "model_location": {
         "lat": 36.37342,
         "lng": -105.25041,
@@ -2418,16 +2422,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 0.9,
-      "last_updated": "2026-11-30T08:28:53.093Z",
+      "snowfall_7day": 0.2,
+      "last_updated": "2026-12-01T02:14:32.200Z",
       "model_location": {
         "lat": 44.331387,
         "lng": -73.87677,
@@ -2442,16 +2446,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
       "snowfall_24hr": 0,
       "snowfall_48hr": 0,
-      "snowfall_7day": 0,
-      "last_updated": "2026-11-30T08:28:53.214Z",
+      "snowfall_7day": 0.1,
+      "last_updated": "2026-12-01T02:14:32.312Z",
       "model_location": {
         "lat": 42.740948,
         "lng": -77.42066,
@@ -2466,16 +2470,16 @@
       "status": "fresh",
       "units": "in",
       "data_source": "Open-Meteo",
-      "window_start": "2026-11-30T08:00:00.000Z",
+      "window_start": "2026-12-01T02:00:00.000Z",
       "window_ends": {
-        "snowfall_24hr": "2026-12-01T08:00:00.000Z",
-        "snowfall_48hr": "2026-12-02T08:00:00.000Z",
-        "snowfall_7day": "2026-12-07T08:00:00.000Z"
+        "snowfall_24hr": "2026-12-02T02:00:00.000Z",
+        "snowfall_48hr": "2026-12-03T02:00:00.000Z",
+        "snowfall_7day": "2026-12-08T02:00:00.000Z"
       },
-      "snowfall_24hr": 1.9,
-      "snowfall_48hr": 7.1,
-      "snowfall_7day": 7.1,
-      "last_updated": "2026-11-30T08:28:53.336Z",
+      "snowfall_24hr": 5.4,
+      "snowfall_48hr": 5.6,
+      "snowfall_7day": 5.8,
+      "last_updated": "2026-12-01T02:14:32.425Z",
       "model_location": {
         "lat": 50.368195,
         "lng": -119.03262,
